@@ -122,6 +122,24 @@ const PROJETOS = [
     ],
   },
   {
+    id: "cargas-mysql", linha: "automacao", status: "producao",
+    titulo: "Cargas para MySQL com controle de lote",
+    problema:
+      "Dados da operação espalhados em SQL Server, planilhas e arquivos passaram a ir todo dia para um MySQL " +
+      "consumido pelo portal corporativo, onde cada operador vê os próprios dados. Cada execução fica registrada " +
+      "num lote, e erro transitório é repetido sozinho.",
+    evidencias: [
+      { valor: "96,7%", texto: "das execuções com sucesso em novembro", tipo: "medido" },
+      { valor: "2,85 mi", texto: "linhas aceitas em novembro", tipo: "medido" },
+      { valor: "10 de 10", texto: "erros plantados detectados pelos testes", tipo: "codigo" },
+    ],
+    stack: ["Python", "SQLAlchemy", "MySQL", "SQL Server", "Docker"],
+    links: [
+      { texto: "Código", url: GH + "cargas-mysql-controle-lote", tipo: "codigo" },
+      { texto: "Análise de ganhos", url: GH + "cargas-mysql-controle-lote/blob/main/ANALISE_GANHOS.md", tipo: "relatorio" },
+    ],
+  },
+  {
     id: "carga-idempotente", linha: "automacao", status: "producao",
     titulo: "Carga idempotente de relatórios de telefonia",
     problema:
