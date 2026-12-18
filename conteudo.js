@@ -21,6 +21,8 @@ const PERFIL = {
     "Construo painéis, robôs e sistemas para operações que ainda dependem de trabalho manual, " +
     "da extração dos dados até a tela de quem decide.",
   sobre: [
+    "Atuo em três frentes: BI, automação e desenvolvimento de sistemas. E costumo cuidar do projeto de ponta a " +
+      "ponta, da extração dos dados até o sistema funcionando nas mãos de quem usa.",
     "Trabalho como analista de dados e desenvolvedor de BI numa operação de atendimento de grande porte. " +
       "O dia a dia é transformar bases operacionais em indicadores: modelagem e DAX no Power BI, " +
       "procedures e views no SQL Server, cargas em Python e BigQuery.",
@@ -30,9 +32,7 @@ const PERFIL = {
     "Fora do trabalho, desenvolvo sistemas completos em Python e Flask: uma plataforma de telemedicina com " +
       "microsserviços, um SaaS para restaurantes, lojas e sites para clientes. Estudo Engenharia de Computação " +
       "e concluo o curso em dezembro de 2026.",
-    "O que junta automação, dados e desenvolvimento no meu trabalho é atuar de ponta a ponta: da extração e do " +
-      "tratamento dos dados até um sistema funcionando nas mãos de quem usa. Por isso, sempre que posso, os " +
-      "projetos abaixo trazem código, testes e uma demo com dados fictícios, não só a descrição.",
+    "Sempre que posso, os projetos abaixo trazem código, testes e uma demo com dados fictícios, não só a descrição.",
   ],
   fatos: [
     { rotulo: "Hoje", texto: "Analista de dados / BI developer, desde 2025" },
