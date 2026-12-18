@@ -30,7 +30,9 @@ const PERFIL = {
     "Fora do trabalho, desenvolvo sistemas completos em Python e Flask: uma plataforma de telemedicina com " +
       "microsserviços, um SaaS para restaurantes, lojas e sites para clientes. Estudo Engenharia de Computação " +
       "e concluo o curso em dezembro de 2026.",
-    "[Uma ou duas frases pessoais: o que você gosta de fazer quando não está programando.]",
+    "O que junta automação, dados e desenvolvimento no meu trabalho é atuar de ponta a ponta: da extração e do " +
+      "tratamento dos dados até um sistema funcionando nas mãos de quem usa. Por isso, sempre que posso, os " +
+      "projetos abaixo trazem código, testes e uma demo com dados fictícios, não só a descrição.",
   ],
   fatos: [
     { rotulo: "Hoje", texto: "Analista de dados / BI developer, desde 2025" },
